@@ -2,13 +2,13 @@
 
 這份不是系統設計筆記。
 
-`iOSEngineerLearningMap.md` 比較偏「大型專案怎麼分層、怎麼切 boundary」。
+`swift-in-production.md` 比較偏「大型專案怎麼分層、怎麼切 boundary」。
 
 這份比較偏你現在說的那種感覺：
 
 > 我在大型專案裡看到一小段 Swift 寫法，表面上只是語法糖，但它其實讓整個 app 變得比較穩、比較好維護。
 
-你可以把這份當成「讀 Unstoppable / 讀大型 Swift 專案時，會一直遇到的 Swift 寫法字典」。
+你可以把這份當成「讀大型 Swift 專案時，會一直遇到的 Swift 寫法字典」。
 
 ---
 
@@ -1432,7 +1432,7 @@ actor WalletCache {
 6. 再看 async-await 怎麼從 View 進入 service。
 7. 最後再看 coordinator / routing / module factory。
 
-如果你把這幾個語法技巧看懂，你再回頭看 Unstoppable 那種大型專案，會突然覺得很多地方不再是魔法。
+如果你把這幾個語法技巧看懂，你再回頭看那種大型專案，會突然覺得很多地方不再是魔法。
 
 它們不是神秘寫法。
 
